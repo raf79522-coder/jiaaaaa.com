@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamu sayangkuuuuuuuuuuu ziyaaaaaaa ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:linear-gradient(135deg,#080814,#1d1135,#331832);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ================= LOGIN ================= */
+
+#loginScreen{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    background:linear-gradient(135deg,#080814,#1d1135);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.login-box{
+    width:350px;
+    padding:50px;
+    border-radius:30px;
+    background:rgba(255,255,255,.1);
+    backdrop-filter:blur(15px);
+    text-align:center;
+}
+
+.login-box h1{
+    font-size:60px;
+}
+
+.login-box input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    margin:20px 0;
+    text-align:center;
+    font-size:16px;
+}
+
+.login-box button{
+    width:100%;
+}
+
+/* ================= BACKGROUND ================= */
+
+.stars{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-2;
+}
+
+.star{
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+    border-radius:50%;
+    animation:blink 3s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity:0.2;
+    }
+}
+
+.hearts{
+    position:fixed;
+    top:-20px;
+    color:#ff5f8f;
+    animation:fall linear forwards;
+    z-index:-1;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-family:'Great Vibes', cursive;
+    font-size:6rem;
+    color:#ffd6e0;
+}
+
+.hero p{
+    max-width:700px;
+    margin-top:20px;
+    line-height:1.8;
+}
+
+button{
+    margin-top:40px;
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    background:#ff4d6d;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px #ff4d6d;
+}
+
+/* ================= SECTION ================= */
+
+section{
+    padding:100px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:60px;
+    font-family:'Great Vibes', cursive;
+}
+
+/* ================= TIMELINE ================= */
+
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:'';
+    position:absolute;
+    width:4px;
+    height:100%;
+    background:#ff4d6d;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.box{
+    width:45%;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    margin:30px 0;
+}
+
+.left{
+    margin-right:auto;
+}
+
+.right{
+    margin-left:auto;
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:.5s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* ================= SURAT ================= */
+
+.envelope{
+    width:260px;
+    height:180px;
+    background:#ff4d6d;
+    border-radius:20px;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    cursor:pointer;
+    font-size:55px;
+    transition:.4s;
+}
+
+.envelope:hover{
+    transform:scale(1.05);
+}
+
+.letter{
+    display:none;
+    max-width:800px;
+    margin:40px auto;
+    padding:50px;
+    border-radius:30px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    line-height:2;
+    text-align:center;
+}
+
+/* ================= REASONS ================= */
+
+.reasons{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.reason{
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,.08);
+    text-align:center;
+    transition:.3s;
+}
+
+.reason:hover{
+    transform:translateY(-10px);
+}
+
+/* ================= COUNTER ================= */
+
+.counter{
+    text-align:center;
+    font-size:4rem;
+    color:#ffd6e0;
+}
+
+/* ================= MAP ================= */
+
+.map-box{
+    border-radius:20px;
+    overflow:hidden;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    padding:60px;
+    text-align:center;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:4rem;
+}
+
+.timeline::before{
+    left:0;
+}
+
+.box{
+    width:100%;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- Musik Latar -->
+<audio id="bgMusic" loop>
+    <source src="plsbisa.mp3" type="audio/mp3">
+</audio>
+
+<!-- LOGIN -->
+<div id="loginScreen">
+
+    <div class="login-box">
+
+        <h1>❤️</h1>
+
+        <h2> Untuk Kamu</h2>
+
+        <p>Masukkan kata rahasia</p>
+
+        <input
+        type="password"
+        id="password"
+        placeholder="sayang tpi bukan -sayang-">
+
+        <button onclick="cekPassword()">
+            Buka Hadiah 🎁
+        </button>
+
+    </div>
+
+</div>
+
+<!-- BINTANG -->
+<div class="stars" id="stars"></div>
+
+<!-- HERO -->
+<section class="hero">
+
+    <h1 id="typing"></h1>
+
+    <p id="typing2"></p>
+
+    <button onclick="document.getElementById('timeline').scrollIntoView()">
+        Mulai Perjalanan Kita ❤️
+    </button>
+
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+
+<h2 class="title">Perjalanan Kita ✨</h2>
+
+<div class="timeline">
+
+<div class="box left">
+<h3>Pertama Bertemu 💕</h3>
+<p>
+aku bikin ini waktu kamu dah tidur di jam 02.39. waktu kamu bantuin aku benerin 2 tugas laporann, hehe makacih cinta. 
+
+kamu tau kan kalo aku orangnya penyendiri, introvert, gasuka ngomong, cuek, dingin, dan susah di ajak ngomong...
+
+di situasi itu aku udah ga peduli lagi tentang masalah cinta dan hubungan pacaran lagi, aku cape. di sisi lainnya aku cape, aku juga kasian sama diriku sendiri yang kesana kesini nyari tempat yang bener bener bikin aku nyaman. maka dari itu aku orangnya tertutup.
+
+-satu server di vd hehe
+waktu itu aku join seperti biasa dan ketemu kamu. aku udah liat kamu udah bicara kesana kesini kayak orang sibukkk, disitu aku gamau ngomong karna gaperlu hehe. tapi waktu kamu ngajak ngomong aku, aku jawab kayak orang normal. 
+tapi disituasi itu aku gamau kenalan sama orang indo karna issue yang aku pikirin, kalo orang orang indo itu di roblox cuma sok cool, sok ganteng, sok cuek, mereka nyari pacar doang. jadi aku pura pura buat jadi orang luar. setelah itu kamu usaha banget buat ngertiin bahasa inggris aku hehe sampe kata kata kamu lupa di translate hehe. disitu aku keluar karna dah cape main.
+
+-chatan di roblox
+di waktu itu kamu minta tiktok aku, tapi aku tau kalo aku kasih akunku, kamu bakal tau kalo aku itu boong. trs waktu itu kamu dah centil hehe cute & beautiful. setelah itu tiap aku liat kamu main VD, aku gamau join karna aku emang gamau ngomong sama orang indo karena aku gasuka. tapi waktu itu aku join sekali dan join lagi lagi lagi, karena aku bosen main apa bingung. 
+setelah itu kamu nyapa aku pas join, trus lanjut ngomong sama yang lain tapi aku misah karna gamau ngomong aja. trus akhirnya kamu ngajak aku ngomong dan sering di ajak ngomong, di posisi itu aku mikir "ni anak kenapa ganggu banget dah, biarin aku sendiri napa". tapi aku cuma ngikutin alur, sampe akhirnya aku sering join dan kita sering akrab sampe kita ketemu beneran.
+
+</p>
+</div>
+
+<div class="box right">
+<h3>Pertama Jalan 🌹</h3>
+<p>
+-waktu ketemu
+aku nggak berharap apa apa dari kamu kek "pasti cantik banget" aku cuma mau ketemu kamu karna kamu itu deket sama aku di daerah situ waktu itu, jadi aku juga mau ikut keluar. 
+pas ketemu kamu pertama kali itu kesan pertamaku itu, bulu Mata kamu yang cantik. raut wajahmu yang lucu gemes. dan di otak aku itu bilang "cantiknya...." aku cuma biaa gitu karna aku masih mikir kalo aku gabisa dapetin kamu karna aku masih insecure, jadi aku nganggap kamu sebagai temen yang cantik.
+
+-pas udah mulai deket
+kita call an kita main, jajan dan lain lain, ada beberapa effort yang ku lakuin pertamakali sama kamu. jemput cewe itu pertama kali dan aku pun, seorang aku yang pemalas, malas keluar.
+ aku gada kepikiran buat males malesan kalo mau jemput kamu, padahal itu jarak terjauh aku. kedua beliin jajan kamu dem, aku kira itu bakalan kurang buat beli jajan, ternyata kamu bukan tipe cewe cewe yang aku benci. aku suka liat kamu pas jajan, aku suka liat kamu pas kamu nyari nyari jajan. suka sifat sifat kamu, kebiasaan kebiasaan kamu, mulai dari situ aku ngerasa nyaman sama kamu. 
+kayak aku bukan nyaman karna kita temen tapi lebih jauh.
+
+-tiba tiba dikenalin mama kamu
+waktu kamu ngejahilin aku buat nelpon bareng mama kamu, aku kira becanda, eh tiba tiba di telpon beneran. aki gaada persiapan sama sekali, jadi waktu itu aku beneran ngomong sejujur jujurnya gada boong. 
+aku bener bener minta restu, bener bener mau sama kamu, dan aku belum tau seberapa susahnya aku minta restu sama mama kamu yng awalnya aja kamu ga dibolehin pacaran, sama kakak kamu, yang awalnya kakak kamu nyuruh putusin hubungan. aku kek dapet kesempatan dengan mereka berdua bolehin aku pacaran sama kamu. eh pas tau seberapa susahnya, aku ngerasa beruntung.
+
+-aku kasih tau ke kamu kalo aku mau pacaran sama kamu.
+aku dah seneng juga itu pertama kalinya aku ngomong langsung ke depan orang yang aku suka. disitu seneng sih kamu mulai centil, mulai lucu, maksudnya kelakuan kelakuan kamu yang lucu dan imut yang bikin aku harus liat kamu terus biar aku ga kelewatan liat momen lucu kamu
+hari demi aku jalanin, kamu itu di mata aku makin spesial, makin takut kamu main sama cowo lain, bikin aku beneran berhenti chat sama cewe lain. seolah olah kamu itu cewe yang aku cari selama ini, dan aku beneran suka banget kamu kirim pap pap yang banyak, aku kayak sedih kamu mikir aku dikasih pap kamu trus aku cuma bilang lucu cantik, trus chatan cewe lain. 
+aku habis bilang kek gitu padahal cek gallery buat mindahin semua foto kamu ke album khusus buat kamu.
+tiap kamu mau pergi kemana mana, aku seneng dan akhirnya makin seneng seneng dan seneng. tiap kamu kabarin aku mau kemana aku selalu nunggu. tapi kalo waktu ga sesuai sama apa yang kamu kabarin, aku makin ovt takut kamu kenapa napa. aku cek media sosial lain kamu, tiktok sama ig. 
+ovt ku bakal berhenti kalo kamu dah mulai nngabarin aku lagi walaupun aku masih kepikiran kamu ngapain aja hehe.
+
+</p>
+</div>
+
+<div class="box left">
+<h3>Hari Kita Bersama ❤️</h3>
+<p>
+-Perubahan aku
+sekarang aku kasih tau beberapa perubahan aku yang aku sadari sebelum sama kamu dan setelah sama kamu.
+sebelum sama kamu, aku selalu lewatin hal hal simpel kayak, selamat malam, hati hati, dan malu sama temen temen aku kalo aku lakuin hal hal romantis. tapi setelah aku sama kamu, aku udah mulai sering bilang selamat malam,  hati hati(walaupun masih sering lupa), trus yang awalnya  aku selalu makan sendiri, pas sama kamu aku ditungguin kamu tanpa kamu tau kalo aku dah selesai makan. 
+disitu waktu aku ke kamar liat kamu nangis antara aku sedih liat kamu nangis dan aku bahagia ada orang yang nungguin aku buat aku makan bareng, bahagia banget aku sama kamu hal hal kecil yang lama aku ga minatin kayak hal hal romantis, aku mulai suka dari kamu. kamu ngajarin aku buat lebih terbuka dan lebih ceria dari sebelum aku pacaran sama kamu. aku bahkan gapeduli temenku mau ngomong aku alay atau engga waktu aku ngomong hal hal romantis waktu call an sama kamu, vidcall an sama kamu. 
+yang aku takutin itu kamu kurang perhatian dari aku karna cuma temenku pada di kamar doang, aku gamau kamu ga aku perhatiin, aku mau selalu perhatiin kamu dimanapun, aku suka kebiasaan kebiasaan kecil kamu. kamu kalo vidcall selalu fokusin ke muka kamu sendiri kan hehe.
+Aku suka kalo kamu itu jadi centil aku suka banget, aku suka kalo kamu lakuin hal hal yang mau kamu lakuin tanpa ada rasa yang nutupin kamu buat melakukan hal hal yang mau kamu lakuin. Aku mau kamu bebas tanpa ada hambatan yang ganggu kamu. Aku gamau kamu takut kalo aku bakal ilfeel, aku dah mabuk cinta sama kamu ahay. Aku dah ga liat bagian dari kamu yang bikin aku ilfeel. Jadi lakuin semua hal yang kamu suka yaa…
+Ada juga beberapa pertanyaan yang harus dan perlu kamu jawab jujur tanpa ada jawaban yang bikin aku bingung.
+1.	Kamu nyaman gak sama aku? Nyaman darimana?
+2.	Hal hal apa aja yang gak kamu suka dari aku? Sebutin semua tanpa ada rasa bikin aku sakit hati!
+3.	Kamu ilfeel gak waktu sama aku? Sebutin semua!
+4.	Kamu jijik ga waktu aku nempel ke kamu terus, apalagi waktu aku cium cium terus? Jelasin kenapa!
+5.	Kamu suka ga cara aku lakuin kamu? Jelasin dengan jelas!
+6.	Aku kurang apa aja pas jadi cowo kamu? Sebutin semua!
+7.	Kamu suka ga kalo aku overthinking in yang berlebih, aku tanya tentang pertanyaan yang menyudutkan, contohnya “kamu darimana?”, “sama siapa?” kayak gitu?
+8.	Apa yang bikin kamu bete pas kamu sama aku waktu di dunia online?
+9.	Apa yang bikin kamu bete pas kamu sama aku waktu ketemuan?
+10.	Apa yang perlu aku lakuin sekarang sebagai cowo kamu?
+11.	Aku ngerepotin kamu engga? Kalo jawaban kamu engga/iya, jelasin juga alasan kamu!
+12.	Apakah aku kurang terbuka dengan perasaan kamu?
+13.	Apakah aku masih kurang kasih kamu perhatian? Aku ga maksain diri buat perhatiin kamu ya, aku suka perhatiin kamu karna aku gamau kamu kurang perhatian dari aku.
+14.	Jawab semua dengan jujur tanpa ada rasa salah ya…
+15.	Waktu vicall, kamu selalu liat wajah kamu sendiri. Kamu gamau liat aku ya?
+
+ Aku sebagai cowo kamu, aku mau berubah jadi lebih baik. Jadi cowo yang kamu makin suka. Jadi aku mau kamu jawab dengan jujur. Dan aku mau kamu beri aku catatan tambahan apa yang kurang dari pertanyaan aku. Contohnya “catatan: kamu jangan ini itu bla bla bla” gitu yaaaa..
+
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALERI -->
+<section>
+
+<h2 class="title">foto si cantikkkkkkkkkkk 📸</h2>
+
+<div class="gallery">
+
+<img src="jia1.jpeg" alt="">
+<img src="Screenshot 2026-06-23 013543.png" alt="">
+<img src="Screenshot 2026-06-23 013600.png" alt="">
+
+</div>
+
+</section>
+
+<!-- SURAT -->
+<section>
+
+<h2 class="title">Surat Untuk ziyaaaaaaa 💌</h2>
+
+<div class="envelope" onclick="bukaSurat()">
+
+📩
+
+<p style="font-size:16px;">
+Klik untuk membuka
+</p>
+
+</div>
+
+<div class="letter" id="loveLetter">
+
+Hai jia ku sayanggg,<br><br>
+
+Terima kasih sudah hadir dalam hidup akuu.<br>
+
+Aku bersyukur bisa mengenal kamu dan
+menjalani banyak cerita bersama kamuu.<br><br>
+
+Terima kasih untuk semua tawa,
+perhatian, dan dukunganmu selama iniii.<br><br>
+
+Semoga kita bisa terus berjalan bersama,
+menciptakan lebih banyak kenangan indahhh.<br><br>
+
+Aku sayang ziyaaaaaaaaaaa ❤️<br><br>
+
+<b>FARELLLLLLLLL</b>
+
+</div>
+
+</section>
+
+<!-- ALASAN -->
+<section>
+
+<h2 class="title">Kenapa Aku Menyayangimu ❤️</h2>
+
+<div class="reasons">
+
+<div class="reason">
+Karena kamu lucuuuuuuuuuuuuuu
+</div>
+
+<div class="reason">
+Karena kamu selalu buat aku senyum dan ketawaaa
+</div>
+
+<div class="reason">
+Karena kamu menerima diriku apa adanya
+</div>
+
+<div class="reason">
+Karena bersamamu aku merasa pulang. dan kamu itu lucu banget, cantik banget, imut banget, centil banget, dan aku suka banget sama kamu
+</div>
+
+</div>
+
+</section>
+
+<!-- COUNTER -->
+<section>
+
+<h2 class="title">
+Kita Sudah Bersama Selama ⏳
+</h2>
+
+<div class="counter" id="daysTogether"></div>
+
+</section>
+
+<!-- MAP -->
+<section>
+
+<h2 class="title">
+Tempat Semuanya Dimulai 📍
+</h2>
+
+<p style="text-align:center;margin-bottom:30px;">
+Di sinilah cerita kita dimulai sayangkuuuuuuuu ❤️
+</p>
+
+<div class="map-box">
+
+<iframe
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.6682664180466!2d110.3498324!3d-7.718697199999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a59001abe9535%3A0xa9f84ddbab83234d!2s2%20Trees%20Street%20Coffee%20Sleman%20Yogyakarta!5e0!3m2!1sid!2sid!4v1782155928467!5m2!1sid!2sid" 
+width="100%"
+height="450"
+style="border:0;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+
+</div>
+
+</section>
+
+<footer>
+
+Terima kasih sudah menjadi bagian
+terindah dalam hidupku ❤️
+
+</footer>
+
+<script>
+
+/* PASSWORD */
+
+function cekPassword(){
+
+let pw = document
+.getElementById("password")
+.value.toLowerCase();
+
+if(pw === "seng"){
+
+document.getElementById("loginScreen")
+.style.display = "none";
+
+document.getElementById("bgMusic")
+.play()
+.catch(error => {
+    console.log("Musik gagal diputar:", error);
+});
+
+}else{
+
+alert("Kata rahasia salah ❤️");
+
+}
+
+}
+
+/* EFEK MENGETIK */
+
+let text1 = "Untuk Kamu ❤️";
+let text2 =
+"Website kecil ini aku buat khusus untuk seseorang yang telah membuat hidupku menjadi lebih berwarna.";
+
+let i = 0;
+let j = 0;
+
+function ketikJudul(){
+
+if(i < text1.length){
+
+document.getElementById("typing")
+.innerHTML += text1.charAt(i);
+
+i++;
+
+setTimeout(ketikJudul,120);
+
+}
+
+}
+
+function ketikParagraf(){
+
+if(j < text2.length){
+
+document.getElementById("typing2")
+.innerHTML += text2.charAt(j);
+
+j++;
+
+setTimeout(ketikParagraf,40);
+
+}
+
+}
+
+ketikJudul();
+
+setTimeout(()=>{
+ketikParagraf();
+},2500);
+
+/* BUKA SURAT */
+
+function bukaSurat(){
+
+document.getElementById("loveLetter")
+.style.display = "block";
+
+}
+
+/* BINTANG */
+
+for(let i=0;i<150;i++){
+
+let star = document.createElement("div");
+
+star.className = "star";
+
+star.style.left = Math.random()*100+"%";
+star.style.top = Math.random()*100+"%";
+
+document.getElementById("stars")
+.appendChild(star);
+
+}
+
+/* HATI JATUH */
+
+setInterval(()=>{
+
+let heart = document.createElement("div");
+
+heart.className = "hearts";
+
+heart.innerHTML = "❤️";
+
+heart.style.left = Math.random()*100+"%";
+heart.style.fontSize =
+(Math.random()*20+15)+"px";
+
+heart.style.animationDuration =
+(Math.random()*5+5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+
+},500);
+
+/* COUNTER HARI */
+
+let startDate = new Date("2026-06-06");
+
+function hitungHari(){
+
+let now = new Date();
+
+let diff = now - startDate;
+
+let days =
+Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("daysTogether")
+.innerHTML = days + " Hari ❤️";
+
+}
+
+hitungHari();
+
+</script>
+
+</body>
+</html>
